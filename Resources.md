@@ -12,6 +12,12 @@ http://www.google.com/design/spec/material-design/introduction.html
 
 https://github.com/mitreid-connect/trust-framework/blob/master/dtf-webapp/card.json 
 
+* Two Amazing Flavors of Legal Markdown (giving a sense of what one would actually do with Legal Material Design):
+
+http://legalmarkdown.com/
+
+https://github.com/compleatang/legal-markdown
+
 ## Relevant Aspects of Key = Value Pairs 
 
 For Legal Materials Design to operate smoothly yet enable scaling it must enable a high degree of distributed and self-organizing structuring to take place.  Structuring including flexible ways of linking content to content (eg for distributed document assembly) and to link content to functionality or display format (eg some systems seek to ensure alerts and decision support to help employees comply with law requiring disclaimers to be rendered in a conspicuous font or that a consumer be required to express consent twice in not less than 24 hours).  
