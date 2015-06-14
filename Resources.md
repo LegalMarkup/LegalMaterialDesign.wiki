@@ -8,6 +8,11 @@ https://github.com/CIVICS/Resources/wiki/Legal-Materials:-Function,-Form-and-Flo
 
 http://www.google.com/design/spec/material-design/introduction.html
 
+* Materialize CSS (great open source tools, especially to start w/re-usable "legal" material cards)
+
+http://materializecss.com/cards.html
+
+
 * MITRE Card-Based Design Concept for Legal Terms:
 
 https://github.com/mitreid-connect/trust-framework/blob/master/dtf-webapp/card.json 
