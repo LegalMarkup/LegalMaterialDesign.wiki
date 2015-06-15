@@ -29,7 +29,7 @@ StoreWell provides a both mobil and web app for massage therapists and their cli
 
 Back of Card:
 
-As an integrative part of overall wellness, massage has a great potential to encourage healthier living. Massage can increase blood circualation circulation,  boost the immusne system,  help to lower blood pressure, reduce headache frequency and more. However, massage alone can not produce the benefits that come with good diet, exercise, and self care. We encourage and envision our users to be proactive and make informed decisions about their healthy futures.
+As an integrative part of overall wellness, massage has a great potential to encourage healthier living. Massage can increase blood circulation,  boost the immune system,  help to lower blood pressure, reduce headache frequency and more. However, massage alone can not produce the benefits that come with good diet, exercise, and self care. We encourage and envision our users to be proactive and make informed decisions about their healthy futures.
  
 
 
