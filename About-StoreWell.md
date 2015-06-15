@@ -59,8 +59,6 @@ Description: We believe that the Plan is one of the key components that adds val
 
 StoreWell provides therapists an easy way to send their suggestions to boost self-care clients so that their clients can be motivated by their progress, and track the many benefits that massage has on their lives. 
 
-
-We believe 
 Front:
 
 Title: Subjective
@@ -69,6 +67,7 @@ Abstract:
 
 Subjective - Current symtoms, how they feel, past history of illness or injury and any limitations, possibility of being pregnant, history of present illness, rate of pain level, etc
 
+Front:
 
 Title: Objective
 
@@ -76,12 +75,18 @@ Abstract:
 
 Objective - Clinical observations derived from interview, palpation, visual exam, posture assessment, mobility, joint movement, skin color, muscle spasms, breathing patterns, active/passive range of motion.  
 
+Front:
+
 Title: Assessment
 
 Abstract: 
+
 Assessment - Treatment used and client response to treatment-immediate results. Therapist documents changes in clients posture and range of motion
+
+Front:
 
 Title: Plan
 
 Abstract:
+
 Plan - Treatment options, recommendations and self-care plan, exercises, reminders for next session. 
