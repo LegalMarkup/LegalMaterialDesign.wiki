@@ -24,7 +24,7 @@ Title: About StoreWell
 
 Abstract: 
 
-StoreWell provides a both mobil and web app for massage therapists and their clients to organize, track and monitor personal health information.  
+StoreWell provides a both mobil and web app for massage therapists and their clients to organize, update, track and monitor personal health information.  
 
 
 Back of Card:
