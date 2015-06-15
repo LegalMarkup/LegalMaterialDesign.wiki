@@ -1,13 +1,12 @@
 #About StoreWell: 
 
-Project Link: https://github.com/prhana/StoreWell/blob/gh-pages/README.md
-
-
 Front:
 
 Title: [5 words]
 
 Abstract: [20 words]
+
+Project Link: https://github.com/prhana/StoreWell/blob/gh-pages/README.md
 
 Back of Card
 
