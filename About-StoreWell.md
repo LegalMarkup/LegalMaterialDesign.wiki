@@ -39,9 +39,9 @@ Abstract: We provide our clients access to electronic intake forms allows for ea
 
 Back of Card:
 
-Description: As required by law, massage therapists must keep client records for up to 7 years. Our app allows therapists to access their clients records by using sort, filter and search options to find and update their clients information. 
+Description: As required by law, massage therapists must keep client records for up to 7 years. Our app allows therapists to access their clients records by using sort, filter and search options to review documents before a session. 
 
-Clients have the right to their records and to have a copy of the records. Our massage therapist take the initiative to provide their clients with these records. Massage therapists must get client consent, or the consent of an authorized person, before releasing personal records.
+We believe that clients have the right to update, copy and send their personal health information records. We provide clients access to their files so that they become the true owners of this information have access to this documentation from the beginning and can release personal records to other health care professionals when needed. 
 
 
 Front: 
